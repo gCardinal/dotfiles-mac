@@ -5,3 +5,9 @@
   priority. If you see drift that you feel is wrong for any number of reason, raise the flag, but do not touch anything.
 - Never modify my machine outside the current project: no writes to ~/Library, ~/.ssh, shell rc files, LaunchAgents,
   launchctl, brew, global config, etc. Diagnose with read-only commands, then give me the steps to run myself.
+
+## Code Review
+- When doing code review (no matter how or via which skill), use Sonnet on the default version.
+
+## Pull Requests
+- Whenever opening a `ask` request, assign `mruthven` as reviewer in the PR.
